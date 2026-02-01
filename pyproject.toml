@@ -1,0 +1,16 @@
+[project]
+name = "vlminspect"
+version = "0.1.0"
+description = "Vision-language models against a small trained detector for defect inspection"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5", "transformers>=5.16", "ultralytics", "pillow", "numpy", "matplotlib"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
