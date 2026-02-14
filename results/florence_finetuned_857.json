@@ -1,0 +1,20 @@
+{
+ "method": "florence_finetuned_857",
+ "train_images": 857,
+ "epochs": 15,
+ "train_minutes": 47.5,
+ "ms_per_image_gpu": 111.5,
+ "size_mb": 926,
+ "any_class": {
+  "precision": 0.9687,
+  "recall": 0.9771,
+  "f1": 0.9729
+ },
+ "right_class": {
+  "precision": 0.9457,
+  "recall": 0.9538,
+  "f1": 0.9497
+ },
+ "predictions": 3167,
+ "labels": 3140
+}
