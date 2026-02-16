@@ -1,0 +1,19 @@
+{
+ "method": "grounding_dino_zero_shot",
+ "model": "IDEA-Research/grounding-dino-tiny",
+ "train_images": 0,
+ "ms_per_image_gpu": 347.0,
+ "size_mb": 689,
+ "any_class": {
+  "precision": 0.038,
+  "recall": 0.0354,
+  "f1": 0.0366
+ },
+ "right_class": {
+  "precision": 0.0007,
+  "recall": 0.0006,
+  "f1": 0.0007
+ },
+ "predictions": 2921,
+ "labels": 3140
+}
