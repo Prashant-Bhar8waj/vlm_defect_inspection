@@ -1,0 +1,19 @@
+{
+ "method": "qwen_zero_shot",
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "train_images": 0,
+ "ms_per_image_gpu": 11435.4,
+ "size_mb": 8510,
+ "any_class": {
+  "precision": 0.0081,
+  "recall": 0.0124,
+  "f1": 0.0098
+ },
+ "right_class": {
+  "precision": 0.0012,
+  "recall": 0.0019,
+  "f1": 0.0015
+ },
+ "predictions": 4823,
+ "labels": 3140
+}
