@@ -1,0 +1,166 @@
+[
+ {
+  "method": "florence_zero_shot_od",
+  "train_images": 0,
+  "ms_per_image_gpu": 188.0,
+  "size_mb": 926,
+  "any_class": {
+   "precision": 0.0039,
+   "recall": 0.0006,
+   "f1": 0.0011
+  },
+  "right_class": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "predictions": 517,
+  "labels": 3140
+ },
+ {
+  "method": "florence_zero_shot_grounding",
+  "train_images": 0,
+  "ms_per_image_gpu": 257.7,
+  "size_mb": 926,
+  "any_class": {
+   "precision": 0.0258,
+   "recall": 0.0092,
+   "f1": 0.0136
+  },
+  "right_class": {
+   "precision": 0.0045,
+   "recall": 0.0016,
+   "f1": 0.0023
+  },
+  "predictions": 1123,
+  "labels": 3140
+ },
+ {
+  "method": "grounding_dino_zero_shot",
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "train_images": 0,
+  "ms_per_image_gpu": 347.0,
+  "size_mb": 689,
+  "any_class": {
+   "precision": 0.038,
+   "recall": 0.0354,
+   "f1": 0.0366
+  },
+  "right_class": {
+   "precision": 0.0007,
+   "recall": 0.0006,
+   "f1": 0.0007
+  },
+  "predictions": 2921,
+  "labels": 3140
+ },
+ {
+  "method": "qwen_zero_shot",
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "train_images": 0,
+  "ms_per_image_gpu": 11435.4,
+  "size_mb": 8510,
+  "any_class": {
+   "precision": 0.0081,
+   "recall": 0.0124,
+   "f1": 0.0098
+  },
+  "right_class": {
+   "precision": 0.0012,
+   "recall": 0.0019,
+   "f1": 0.0015
+  },
+  "predictions": 4823,
+  "labels": 3140
+ },
+ {
+  "method": "florence_finetuned_50",
+  "train_images": 50,
+  "epochs": 60,
+  "train_minutes": 11.2,
+  "ms_per_image_gpu": 110.0,
+  "size_mb": 926,
+  "any_class": {
+   "precision": 0.948,
+   "recall": 0.9283,
+   "f1": 0.9381
+  },
+  "right_class": {
+   "precision": 0.8146,
+   "recall": 0.7978,
+   "f1": 0.8061
+  },
+  "predictions": 3075,
+  "labels": 3140
+ },
+ {
+  "method": "yolo11n_50",
+  "train_images": 50,
+  "train_minutes": 19.3,
+  "ms_per_image_gpu": 6.8,
+  "size_mb": 10,
+  "score_threshold": 0.35,
+  "any_class": {
+   "precision": 0.8695,
+   "recall": 0.8379,
+   "f1": 0.8534
+  },
+  "right_class": {
+   "precision": 0.8249,
+   "recall": 0.7949,
+   "f1": 0.8096
+  },
+  "predictions": 3026,
+  "labels": 3140,
+  "at_default_threshold_0.25": {
+   "precision": 0.7871,
+   "recall": 0.8194,
+   "f1": 0.8029
+  }
+ },
+ {
+  "method": "florence_finetuned_857",
+  "train_images": 857,
+  "epochs": 15,
+  "train_minutes": 47.5,
+  "ms_per_image_gpu": 111.5,
+  "size_mb": 926,
+  "any_class": {
+   "precision": 0.9687,
+   "recall": 0.9771,
+   "f1": 0.9729
+  },
+  "right_class": {
+   "precision": 0.9457,
+   "recall": 0.9538,
+   "f1": 0.9497
+  },
+  "predictions": 3167,
+  "labels": 3140
+ },
+ {
+  "method": "yolo11n_857",
+  "train_images": 857,
+  "train_minutes": null,
+  "ms_per_image_gpu": 7.0,
+  "size_mb": 10,
+  "score_threshold": 0.55,
+  "any_class": {
+   "precision": 0.9326,
+   "recall": 0.9567,
+   "f1": 0.9445
+  },
+  "right_class": {
+   "precision": 0.927,
+   "recall": 0.951,
+   "f1": 0.9388
+  },
+  "predictions": 3221,
+  "labels": 3140,
+  "at_default_threshold_0.25": {
+   "precision": 0.8514,
+   "recall": 0.9688,
+   "f1": 0.9063
+  }
+ }
+]
