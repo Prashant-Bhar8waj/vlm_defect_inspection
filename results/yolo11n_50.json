@@ -1,0 +1,25 @@
+{
+ "method": "yolo11n_50",
+ "train_images": 50,
+ "train_minutes": 19.3,
+ "ms_per_image_gpu": 6.8,
+ "size_mb": 10,
+ "score_threshold": 0.35,
+ "any_class": {
+  "precision": 0.8695,
+  "recall": 0.8379,
+  "f1": 0.8534
+ },
+ "right_class": {
+  "precision": 0.8249,
+  "recall": 0.7949,
+  "f1": 0.8096
+ },
+ "predictions": 3026,
+ "labels": 3140,
+ "at_default_threshold_0.25": {
+  "precision": 0.7871,
+  "recall": 0.8194,
+  "f1": 0.8029
+ }
+}
