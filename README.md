@@ -72,7 +72,7 @@ weights with the usual language-model loss, so that the model writes this text f
 the defects sorted from top to bottom. Training runs in full precision. 60 passes over the 50 images
 took 11 minutes, and 15 passes over the 857 images took 48 minutes. YOLO11n on 50 images took
 19 minutes. The 857-image YOLO model is the one from the
-[edge-defect-detector](../edge-defect-detector) project.
+[edge-defect-detector](https://github.com/Prashant-Bhar8waj/edge_defect_detector) project.
 
 The matching and the three scores are in [src/vlminspect/metrics.py](src/vlminspect/metrics.py), with tests.
 
