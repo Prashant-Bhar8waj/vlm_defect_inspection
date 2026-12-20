@@ -14,6 +14,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from vlminspect import NAMES
 from vlminspect.data import boxes_of, image_paths
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import notes_style  # noqa: E402  (the look of my study notes)
+
+notes_style.use()
+
+
 ROOT = Path(__file__).resolve().parents[1]
 ORDER = ["florence_zero_shot_od", "florence_zero_shot_grounding", "grounding_dino_zero_shot", "qwen_zero_shot",
          "florence_finetuned_50", "yolo11n_50", "florence_finetuned_857", "yolo11n_857"]
@@ -61,7 +67,7 @@ def main():
     fig, ax = plt.subplots(figsize=(10, 4.2))
     y = np.arange(len(rows))[::-1]
     ax.barh(y + 0.19, [r["any_class"]["f1"] for r in rows], 0.38, color="#b8c4d0", label="defect found, class ignored")
-    bars = ax.barh(y - 0.19, [r["right_class"]["f1"] for r in rows], 0.38, color="#1f77b4", label="defect found with the right class")
+    bars = ax.barh(y - 0.19, [r["right_class"]["f1"] for r in rows], 0.38, color="#2F80ED", label="defect found with the right class")
     for bar, r in zip(bars, rows):
         ax.text(bar.get_width() + 0.01, bar.get_y() + bar.get_height() / 2,
                 f"{r['right_class']['f1']:.2f}   {r['ms_per_image_gpu']:.0f} ms, {r['size_mb']} MB", va="center", fontsize=8.5)
